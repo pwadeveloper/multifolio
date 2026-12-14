@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Serve the dejiajetomobi.com mirror locally.
+"""Serve the Multimudia portfolio locally.
 
     python3 serve.py [port]     # default 8777
 

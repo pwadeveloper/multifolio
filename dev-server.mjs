@@ -10,7 +10,7 @@ const routes={'/api/checkout':checkout,'/api/payment-config':config,'/api/verify
 const redirects=new Map(JSON.parse(await readFile('vercel.json','utf8')).redirects.filter(r=>!/[(:*]/.test(r.source)).map(r=>[r.source,{to:r.destination,code:r.permanent?308:307}]));
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.rsc':'text/x-component; charset=utf-8','.woff2':'font/woff2','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.ico':'image/x-icon','.wav':'audio/wav'};
 http.createServer(async(req,res)=>{
- res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
+ res.setHeader('Cache-Control','no-store, no-cache, must-revalidate');res.setHeader('Pragma','no-cache');res.setHeader('Expires','0');res.setHeader('X-Content-Type-Options','nosniff');
  try{
  const url=new URL(req.url,'http://localhost:'+port);
  if(routes[url.pathname]){

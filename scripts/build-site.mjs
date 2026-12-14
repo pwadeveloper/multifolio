@@ -1,4 +1,4 @@
-import {cp,mkdir,rm,readFile,writeFile} from 'node:fs/promises';
+import {cp,mkdir,rm,writeFile} from 'node:fs/promises';
 import path from 'node:path';
 // Explicit public output: never deploy the private admin server, credentials, or old gallery.
 const out='dist';
@@ -9,8 +9,4 @@ for(const name of ['index.html','.rsc','selected-work.rsc','pricing.rsc','works.
 for(const name of ['selected-work','pricing','checkout','book']){await mkdir(path.join(out,name),{recursive:true});await cp(path.join('mirror',name,'index.html'),path.join(out,name,'index.html'));}
 await cp('mirror/assets',path.join(out,'assets'),{recursive:true});
 await writeFile(path.join(out,'gtag-stub.js'),'window.dataLayer=window.dataLayer||[];\n');
-// Keep the public metadata consistent with the new portfolio owner.
-for(const name of ['selected-work/index.html','pricing/index.html','selected-work.rsc','pricing.rsc','.rsc']){
- let text=await readFile(path.join(out,name),'utf8');text=text.replaceAll('Deji Ajetomobi','Multimudia');await writeFile(path.join(out,name),text);
-}
 console.log('Built public portfolio in dist/');
