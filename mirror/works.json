@@ -1,6 +1,105 @@
 [
   {
     "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=9YYJ2u6n1FM",
+    "embedUrl": "https://www.youtube.com/embed/9YYJ2u6n1FM",
+    "id": "a1399d6f-5398-491e-8e94-c6f35e7e5ee5",
+    "title": "Creating a Brag Doc",
+    "category": "Reels",
+    "createdAt": "2026-12-14T12:47:04.462475+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=eyMR3mnzpu8",
+    "embedUrl": "https://www.youtube.com/embed/eyMR3mnzpu8",
+    "id": "18322611-dab9-4147-a3c3-7d547b9bc242",
+    "title": "Ai Workflows",
+    "category": "Reels",
+    "createdAt": "2026-12-14T12:46:19.609265+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=d2L0h4DdrnM",
+    "embedUrl": "https://www.youtube.com/embed/d2L0h4DdrnM",
+    "id": "1474be95-6872-47b8-bd4b-2a44c1df9427",
+    "title": "Deep Work vs Low Lift",
+    "category": "Reels",
+    "createdAt": "2026-12-14T12:45:54.912458+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=sXH2waONHtk",
+    "embedUrl": "https://www.youtube.com/embed/sXH2waONHtk",
+    "id": "f0275304-18fa-42cb-88e6-d33393532cbe",
+    "title": "Tell me about yourself",
+    "category": "Reels",
+    "createdAt": "2026-12-14T12:45:27.387548+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=cN0fSJf39t8",
+    "embedUrl": "https://www.youtube.com/embed/cN0fSJf39t8",
+    "id": "6b188ba1-14f0-4c56-81f2-1b280e35e67e",
+    "title": "Get a Job",
+    "category": "Reels",
+    "createdAt": "2026-12-14T12:44:29.038679+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=HVdJuAvTsxA",
+    "embedUrl": "https://www.youtube.com/embed/HVdJuAvTsxA",
+    "id": "1ec10485-b515-421e-ab5a-fb128bcf13b8",
+    "title": "A designer of value",
+    "category": "Youtube",
+    "createdAt": "2026-12-14T12:42:50.564645+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=cyEiRQfTsYY",
+    "embedUrl": "https://www.youtube.com/embed/cyEiRQfTsYY",
+    "id": "c41d9c9f-b354-4687-9402-dbb6a296c7bb",
+    "title": "Use Ai to Ship",
+    "category": "Youtube",
+    "createdAt": "2026-12-14T12:42:26.886802+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=QxmKLgq0ETk",
+    "embedUrl": "https://www.youtube.com/embed/QxmKLgq0ETk",
+    "id": "5d34d0bb-14a8-43f0-897b-6edc748c57f0",
+    "title": "Fix your attention span",
+    "category": "Youtube",
+    "createdAt": "2026-12-14T12:42:01.584795+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=B7f7t1tDOMA",
+    "embedUrl": "https://www.youtube.com/embed/B7f7t1tDOMA",
+    "id": "577363ae-ae63-4020-ba9a-ac5e226b697a",
+    "title": "Ai Productivity Workflows",
+    "category": "Youtube",
+    "createdAt": "2026-12-14T12:41:28.784711+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=Xy4Fg7LvI9M",
+    "embedUrl": "https://www.youtube.com/embed/Xy4Fg7LvI9M",
+    "id": "dedbe9c6-13ad-41c8-9bcf-fc6ebe68dd4d",
+    "title": "Ai Skills to learn in 2027",
+    "category": "Youtube",
+    "createdAt": "2026-12-14T12:41:04.682609+00:00"
+  },
+  {
+    "provider": "youtube",
+    "url": "https://www.youtube.com/watch?v=IkZ9Bx_ms4w",
+    "embedUrl": "https://www.youtube.com/embed/IkZ9Bx_ms4w",
+    "id": "3dfb67d2-cc63-4b2d-bb64-3586343b9ed5",
+    "title": "How to show your impact",
+    "category": "Youtube",
+    "createdAt": "2026-12-14T12:40:26.567335+00:00"
+  },
+  {
+    "provider": "youtube",
     "url": "https://www.youtube.com/watch?v=FpnMyJikubI",
     "embedUrl": "https://www.youtube.com/embed/FpnMyJikubI",
     "id": "24983fc8-3016-4d06-bf31-19b2fe95d982",
